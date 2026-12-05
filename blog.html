@@ -58,14 +58,12 @@
             cursor: default;
         }
 
-        /* Hide default cursor on desktop for custom cursor */
         @media (min-width: 1024px) {
             body, a, button, input, select, textarea {
                 cursor: none !important;
             }
         }
 
-        /* Custom Cursor Styles */
         .custom-cursor {
             pointer-events: none;
             position: fixed;
@@ -89,7 +87,6 @@
         .cursor-expanded { width: 44px; height: 44px; background-color: rgba(0, 0, 0, 0.08); border: 1px solid rgba(0, 0, 0, 0.3); backdrop-filter: blur(4px); }
         .cursor-text-mode { width: 72px; height: 72px; background-color: #000000; color: #ffffff; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3); }
 
-        /* Nav Styles */
         .curved-glass-nav {
             background: rgba(255, 255, 255, 0.90);
             backdrop-filter: blur(24px);
@@ -114,7 +111,6 @@
 </head>
 <body class="bg-white text-neutral-900 antialiased selection:bg-black selection:text-white overflow-x-hidden w-full relative">
 
-    <!-- Custom Mouse Cursor Element -->
     <div id="custom-cursor" class="custom-cursor cursor-dot hidden lg:flex">
         <span id="cursor-label"></span>
     </div>
@@ -195,32 +191,35 @@
 
     <!-- FEATURED POST -->
     <section class="pb-16 max-w-7xl mx-auto px-6">
-        <a href="blog-post-1.html" class="block p-8 md:p-12 rounded-3xl bg-black text-white relative overflow-hidden shadow-2xl group cursor-pointer" data-aos="fade-up" data-cursor="link">
-            <div class="absolute top-0 right-0 w-64 h-64 bg-neutral-800 rounded-full blur-3xl opacity-50 group-hover:opacity-70 transition-opacity"></div>
-            
-            <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-                <div class="space-y-6">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-neutral-800 border border-neutral-700 text-[10px] font-mono tracking-widest text-neutral-300 uppercase">
-                        Featured Article
-                    </div>
-                    <h2 class="text-3xl md:text-4xl font-black leading-tight group-hover:underline decoration-2 underline-offset-4">
-                        Why Most Meta Ads Fail (And How to Fix Yours)
-                    </h2>
-                    <p class="text-neutral-400 text-sm leading-relaxed max-w-lg">
-                        Most businesses burn their ad budget by targeting the wrong audiences or using weak creatives. Here is the exact framework I use to turn failing campaigns into profitable lead generators.
-                    </p>
-                    <div class="flex items-center gap-4 pt-2">
-                        <div class="w-10 h-10 rounded-full bg-neutral-800 flex items-center justify-center text-xs font-bold">SF</div>
-                        <div>
-                            <p class="text-sm font-bold">Salmanul Faris</p>
-                            <p class="text-[10px] font-mono text-neutral-500">Oct 15, 2026 · 5 min read</p>
+        <!-- Fixed the layout: Used <a> properly with display block -->
+        <a href="blog-post-1.html" class="block w-full" data-cursor="link">
+            <div class="p-8 md:p-12 rounded-3xl bg-black text-white relative overflow-hidden shadow-2xl group hover:ring-2 hover:ring-black transition-all" data-aos="fade-up">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-neutral-800 rounded-full blur-3xl opacity-50 group-hover:opacity-70 transition-opacity"></div>
+                
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-neutral-800 border border-neutral-700 text-[10px] font-mono tracking-widest text-neutral-300 uppercase">
+                            Featured Article
+                        </div>
+                        <h2 class="text-3xl md:text-4xl font-black leading-tight group-hover:underline decoration-2 underline-offset-4">
+                            Why Most Meta Ads Fail (And How to Fix Yours)
+                        </h2>
+                        <p class="text-neutral-400 text-sm leading-relaxed max-w-lg">
+                            Most businesses burn their ad budget by targeting the wrong audiences or using weak creatives. Here is the exact framework I use to turn failing campaigns into profitable lead generators.
+                        </p>
+                        <div class="flex items-center gap-4 pt-2">
+                            <div class="w-10 h-10 rounded-full bg-neutral-800 flex items-center justify-center text-xs font-bold">SF</div>
+                            <div>
+                                <p class="text-sm font-bold">Salmanul Faris</p>
+                                <p class="text-[10px] font-mono text-neutral-500">Oct 15, 2026 · 5 min read</p>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="hidden lg:flex justify-end">
-                    <div class="w-64 h-64 rounded-2xl border border-neutral-800 bg-neutral-900 flex flex-col items-center justify-center space-y-4 shadow-inner">
-                        <i class="fa-solid fa-bullseye text-5xl text-neutral-700 group-hover:text-white transition-colors"></i>
-                        <span class="text-xs font-mono text-neutral-500 uppercase tracking-widest">Read Case Study</span>
+                    <div class="hidden lg:flex justify-end">
+                        <div class="w-64 h-64 rounded-2xl border border-neutral-800 bg-neutral-900 flex flex-col items-center justify-center space-y-4 shadow-inner">
+                            <i class="fa-solid fa-bullseye text-5xl text-neutral-700 group-hover:text-white transition-colors"></i>
+                            <span class="text-xs font-mono text-neutral-500 uppercase tracking-widest">Read Case Study</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -236,22 +235,24 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             
-            <!-- Post 1 -->
-            <a href="blog-post-1.html" class="block p-6 rounded-3xl border border-neutral-200 bg-white hover:border-black transition-all group cursor-pointer shadow-sm hover:shadow-xl" data-aos="fade-up" data-cursor="link">
-                <div class="flex items-center justify-between mb-4">
-                    <span class="px-2.5 py-1 bg-neutral-100 text-neutral-600 text-[10px] font-mono uppercase tracking-wider rounded-md">SEO</span>
-                    <i class="fa-solid fa-arrow-right text-neutral-300 group-hover:text-black transition-colors -rotate-45 group-hover:rotate-0"></i>
-                </div>
-                <h4 class="text-xl font-bold text-neutral-900 mb-3 group-hover:underline decoration-1 underline-offset-4">The Ultimate Local SEO Checklist for Calicut Businesses</h4>
-                <p class="text-sm text-neutral-600 line-clamp-3 mb-6">If you own a local business, showing up on Google Maps is critical. Follow this step-by-step checklist to dominate local search results.</p>
-                <div class="flex items-center justify-between text-[10px] font-mono text-neutral-400 mt-auto pt-4 border-t border-neutral-100">
-                    <span>Oct 10, 2026</span>
-                    <span>4 min read</span>
-                </div>
+            <!-- Post 1 (Linked) -->
+            <a href="blog-post-1.html" class="block w-full" data-cursor="link">
+                <article class="p-6 rounded-3xl border border-neutral-200 bg-white hover:border-black transition-all group cursor-pointer shadow-sm hover:shadow-xl h-full flex flex-col" data-aos="fade-up">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-2.5 py-1 bg-neutral-100 text-neutral-600 text-[10px] font-mono uppercase tracking-wider rounded-md">SEO</span>
+                        <i class="fa-solid fa-arrow-right text-neutral-300 group-hover:text-black transition-colors -rotate-45 group-hover:rotate-0"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-neutral-900 mb-3 group-hover:underline decoration-1 underline-offset-4">The Ultimate Local SEO Checklist for Calicut Businesses</h4>
+                    <p class="text-sm text-neutral-600 line-clamp-3 mb-6">If you own a local business, showing up on Google Maps is critical. Follow this step-by-step checklist to dominate local search results.</p>
+                    <div class="flex items-center justify-between text-[10px] font-mono text-neutral-400 mt-auto pt-4 border-t border-neutral-100">
+                        <span>Oct 10, 2026</span>
+                        <span>4 min read</span>
+                    </div>
+                </article>
             </a>
 
             <!-- Post 2 -->
-            <article class="p-6 rounded-3xl border border-neutral-200 bg-white hover:border-black transition-all group cursor-pointer shadow-sm hover:shadow-xl" data-aos="fade-up" data-aos-delay="100" data-cursor="link">
+            <article class="p-6 rounded-3xl border border-neutral-200 bg-white hover:border-black transition-all group cursor-pointer shadow-sm hover:shadow-xl h-full flex flex-col" data-aos="fade-up" data-aos-delay="100" data-cursor="link">
                 <div class="flex items-center justify-between mb-4">
                     <span class="px-2.5 py-1 bg-neutral-100 text-neutral-600 text-[10px] font-mono uppercase tracking-wider rounded-md">Google Ads</span>
                     <i class="fa-solid fa-arrow-right text-neutral-300 group-hover:text-black transition-colors -rotate-45 group-hover:rotate-0"></i>
@@ -265,7 +266,7 @@
             </article>
 
             <!-- Post 3 -->
-            <article class="p-6 rounded-3xl border border-neutral-200 bg-white hover:border-black transition-all group cursor-pointer shadow-sm hover:shadow-xl" data-aos="fade-up" data-aos-delay="200" data-cursor="link">
+            <article class="p-6 rounded-3xl border border-neutral-200 bg-white hover:border-black transition-all group cursor-pointer shadow-sm hover:shadow-xl h-full flex flex-col" data-aos="fade-up" data-aos-delay="200" data-cursor="link">
                 <div class="flex items-center justify-between mb-4">
                     <span class="px-2.5 py-1 bg-neutral-100 text-neutral-600 text-[10px] font-mono uppercase tracking-wider rounded-md">Strategy</span>
                     <i class="fa-solid fa-arrow-right text-neutral-300 group-hover:text-black transition-colors -rotate-45 group-hover:rotate-0"></i>
@@ -304,7 +305,6 @@
         </div>
     </footer>
 
-    <!-- AOS Animation Library Script -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init({ once: true, duration: 800, offset: 50 });
@@ -316,7 +316,6 @@
             link.addEventListener('click', () => { mobileMenu.classList.add('hidden'); });
         });
 
-        // Custom Mouse Cursor Logic
         const cursor = document.getElementById('custom-cursor');
         const cursorLabel = document.getElementById('cursor-label');
         let mouseX = 0, mouseY = 0, cursorX = 0, cursorY = 0;
