@@ -252,7 +252,7 @@
 
             <!-- Contact Form -->
             <div class="lg:col-span-7" data-aos="fade-left">
-                <form id="contact-form" onsubmit="handleFormSubmit(event)" class="p-8 sm:p-10 rounded-3xl border border-neutral-200 bg-white space-y-6 shadow-xl relative overflow-hidden">
+                <form id="contact-form" class="p-8 sm:p-10 rounded-3xl border border-neutral-200 bg-white space-y-6 shadow-xl relative overflow-hidden">
                     <!-- Decorative corner accent -->
                     <div class="absolute top-0 right-0 w-32 h-32 bg-neutral-50 rounded-bl-full -z-10"></div>
                     
@@ -341,18 +341,40 @@
             });
         });
 
-        // Form Submit Logic
-        function handleFormSubmit(event) {
-            event.preventDefault();
+               // WhatsApp Form Submit Logic
+        const form = document.getElementById('contact-form');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault(); // Stop normal form submission
+
+            // Get the values from the form
+            const name = form.querySelector('input[name="name"]').value;
+            const email = form.querySelector('input[name="email"]').value;
+            const phone = form.querySelector('input[name="phone"]').value;
+            const service = form.querySelector('select[name="service"]').value;
+            const message = form.querySelector('textarea[name="message"]').value;
+
+            // Your WhatsApp Number (Country code without the + sign)
+            const myWhatsAppNumber = "918078254225"; 
+
+            // Format the message (using %0A for line breaks)
+            const text = `*New Inquiry from Website*%0A%0A*Name:* ${name}%0A*Email:* ${email}%0A*Phone:* ${phone}%0A*Service:* ${service}%0A%0A*Message:*%0A${message}`;
+
+            // Create the WhatsApp link
+            const whatsappLink = `https://wa.me/${myWhatsAppNumber}?text=${text}`;
+
+            // Open WhatsApp in a new tab
+            window.open(whatsappLink, '_blank');
+            
+            // Show success message and reset form
             const successMsg = document.getElementById('form-success');
             successMsg.classList.remove('hidden');
-            event.target.reset();
+            form.reset();
             
-            // Auto-hide success message after 5 seconds
             setTimeout(() => {
                 successMsg.classList.add('hidden');
             }, 5000);
-        }
+        });
 
         // Custom Mouse Cursor Logic
         const cursor = document.getElementById('custom-cursor');
