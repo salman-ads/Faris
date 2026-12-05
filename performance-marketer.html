@@ -17,13 +17,9 @@
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://salman-ads.github.io/Faris/performance-marketer.html">
     
-    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts Inter -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <!-- AOS Animation Library -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     
     <script>
@@ -58,14 +54,12 @@
             cursor: default;
         }
 
-        /* Hide default cursor on desktop for custom cursor */
         @media (min-width: 1024px) {
             body, a, button, input, select, textarea {
                 cursor: none !important;
             }
         }
 
-        /* Custom Cursor Styles */
         .custom-cursor {
             pointer-events: none;
             position: fixed;
@@ -89,7 +83,6 @@
         .cursor-expanded { width: 44px; height: 44px; background-color: rgba(0, 0, 0, 0.08); border: 1px solid rgba(0, 0, 0, 0.3); backdrop-filter: blur(4px); }
         .cursor-text-mode { width: 72px; height: 72px; background-color: #000000; color: #ffffff; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3); }
 
-        /* Nav Styles */
         .curved-glass-nav {
             background: rgba(255, 255, 255, 0.90);
             backdrop-filter: blur(24px);
@@ -114,7 +107,6 @@
 </head>
 <body class="bg-white text-neutral-900 antialiased selection:bg-black selection:text-white overflow-x-hidden w-full relative">
 
-    <!-- Custom Mouse Cursor Element -->
     <div id="custom-cursor" class="custom-cursor cursor-dot hidden lg:flex">
         <span id="cursor-label"></span>
     </div>
@@ -184,7 +176,6 @@
                     Performance Marketing
                 </div>
                 
-                <!-- Fixed the text overflow here -->
                 <h1 class="text-4xl sm:text-5xl md:text-7xl font-black tracking-tight leading-[1.08] text-neutral-900 w-full break-words px-2">
                     Turn Ad Spend Into <span class="underline decoration-black decoration-4">Measurable Revenue</span>.
                 </h1>
@@ -202,7 +193,6 @@
                 </div>
             </div>
             
-            <!-- Right side decorative elements -->
             <div class="lg:col-span-5 relative flex justify-center items-center h-[350px]" data-aos="zoom-in">
                 <div class="absolute w-64 h-64 bg-black rounded-full blur-[100px] opacity-10"></div>
                 <div class="relative w-full max-w-sm p-6 rounded-3xl border border-neutral-200 bg-white/80 backdrop-blur-xl shadow-2xl space-y-4 z-10">
@@ -321,7 +311,6 @@
         </div>
     </footer>
 
-    <!-- AOS Animation Library Script -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init({ once: true, duration: 800, offset: 50 });
@@ -333,7 +322,6 @@
             link.addEventListener('click', () => { mobileMenu.classList.add('hidden'); });
         });
 
-        // Custom Mouse Cursor Logic
         const cursor = document.getElementById('custom-cursor');
         const cursorLabel = document.getElementById('cursor-label');
         let mouseX = 0, mouseY = 0, cursorX = 0, cursorY = 0;
