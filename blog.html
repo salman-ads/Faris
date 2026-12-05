@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HLDDZRZJBK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HLDDZRZJBK');
+    </script>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Marketing Blog | Insights by Salmanul Faris</title>
+    <meta name="description" content="Read the latest digital marketing insights, tips on SEO, Meta Ads, Google Ads, and performance marketing strategies by Salmanul Faris.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://salman-ads.github.io/Faris/blog.html">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            black: '#0a0a0a',
+                            light: '#fcfcfc',
+                            muted: '#525252',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #0a0a0a;
+            font-family: 'Inter', sans-serif;
+            cursor: default;
+        }
+
+        /* Hide default cursor on desktop for custom cursor */
+        @media (min-width: 1024px) {
+            body, a, button, input, select, textarea {
+                cursor: none !important;
+            }
+        }
+
+        /* Custom Cursor Styles */
+        .custom-cursor {
+            pointer-events: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 9999;
+            transform: translate(-50%, -50%);
+            transition: width 0.2s ease, height 0.2s ease, background-color 0.2s ease, border 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 9px;
+            font-family: monospace;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: #000000;
+            border-radius: 9999px;
+        }
+        .cursor-dot { width: 10px; height: 10px; background-color: #000000; box-shadow: 0 0 12px rgba(0, 0, 0, 0.4); }
+        .cursor-expanded { width: 44px; height: 44px; background-color: rgba(0, 0, 0, 0.08); border: 1px solid rgba(0, 0, 0, 0.3); backdrop-filter: blur(4px); }
+        .cursor-text-mode { width: 72px; height: 72px; background-color: #000000; color: #ffffff; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3); }
+
+        /* Nav Styles */
+        .curved-glass-nav {
+            background: rgba(255, 255, 255, 0.90);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+            border-radius: 9999px;
+        }
+        .glass-nav-link { transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+        .glass-nav-link:hover {
+            background: rgba(0, 0, 0, 0.06);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            transform: translateY(-1px);
+        }
+        .grid-bg {
+            background-image: radial-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+    </style>
+</head>
+<body class="bg-white text-neutral-900 antialiased selection:bg-black selection:text-white overflow-x-hidden">
+
+    <!-- Custom Mouse Cursor Element -->
+    <div id="custom-cursor" class="custom-cursor cursor-dot hidden lg:flex">
+        <span id="cursor-label"></span>
+    </div>
+
+    <!-- HEADER -->
+    <header class="fixed top-6 left-0 right-0 z-50 flex justify-center px-4 transition-all duration-300">
+        <div class="max-w-7xl w-full curved-glass-nav px-6 h-16 flex items-center justify-between">
+            <a href="index.html" class="text-sm font-black tracking-tighter uppercase flex items-center gap-2 group" data-cursor="link">
+                <span class="w-3 h-3 bg-black rounded-xs transition-transform group-hover:rotate-45"></span>
+                Salmanul Faris
+            </a>
+            
+            <nav class="hidden xl:flex items-center space-x-1 text-[10px] font-semibold uppercase tracking-widest text-neutral-600">
+                <a href="index.html#about" class="glass-nav-link px-3 py-1.5 rounded-full hover:text-black" data-cursor="link">About</a>
+                <a href="services.html" class="glass-nav-link px-3 py-1.5 rounded-full hover:text-black" data-cursor="link">Services</a>
+                <a href="blog.html" class="px-3 py-1.5 rounded-full bg-black text-white" data-cursor="link">Blog</a>
+                <a href="index.html#projects" class="glass-nav-link px-3 py-1.5 rounded-full hover:text-black" data-cursor="link">Projects</a>
+                <a href="contact.html" class="glass-nav-link px-3 py-1.5 rounded-full hover:text-black" data-cursor="link">Contact</a>
+            </nav>
+
+            <div class="hidden lg:flex items-center gap-3">
+                <a href="https://www.linkedin.com/in/salmanuldigital/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full border border-neutral-300 text-black text-[11px] font-semibold uppercase tracking-wider hover:bg-neutral-100 transition-all shadow-xs hover:scale-105" data-cursor="button">LinkedIn</a>
+                <a href="https://wa.me/918078254225" target="_blank" class="px-4 py-2 rounded-full bg-black text-white text-[11px] font-semibold uppercase tracking-wider hover:bg-neutral-800 transition-all shadow-xs hover:scale-105" data-cursor="button">WhatsApp Me</a>
+            </div>
+            
+            <button id="menu-btn" class="xl:hidden text-black text-xl focus:outline-none p-1.5" data-cursor="button">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden absolute top-20 left-6 right-6 bg-white/95 backdrop-blur-2xl border border-neutral-200 rounded-3xl px-6 py-6 space-y-3 shadow-2xl max-h-[80vh] overflow-y-auto">
+            <a href="index.html#about" class="block text-xs font-semibold uppercase tracking-wider text-neutral-700 hover:text-black py-1">About Me</a>
+            <a href="services.html" class="block text-xs font-semibold uppercase tracking-wider text-neutral-700 hover:text-black py-1">Services</a>
+            <a href="blog.html" class="block text-xs font-semibold uppercase tracking-wider text-black py-1">Blog</a>
+            <a href="index.html#projects" class="block text-xs font-semibold uppercase tracking-wider text-neutral-700 hover:text-black py-1">Projects</a>
+            <a href="contact.html" class="block text-xs font-semibold uppercase tracking-wider text-neutral-700 hover:text-black py-1">Contact</a>
+            <div class="pt-2">
+                <a href="https://www.linkedin.com/in/salmanuldigital/" target="_blank" rel="noopener noreferrer" class="block text-center w-full py-2.5 mb-2 rounded-full border border-neutral-300 text-black text-xs font-semibold uppercase tracking-wider hover:bg-neutral-100 transition-all">LinkedIn</a>
+                <a href="https://wa.me/918078254225" target="_blank" class="block text-center w-full py-2.5 rounded-full bg-black text-white text-xs font-semibold uppercase tracking-wider">WhatsApp Me</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="pt-44 pb-16 flex items-center justify-center grid-bg relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 w-full text-center space-y-6 relative z-10" data-aos="fade-up">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-neutral-200 bg-neutral-50 text-xs font-mono tracking-widest text-neutral-700 uppercase shadow-xs">
+                <span class="w-2 h-2 rounded-full bg-black animate-ping"></span>
+                Insights & Strategies
+            </div>
+            <h1 class="text-5xl sm:text-7xl font-black tracking-tight leading-[1.08] text-neutral-900 max-w-4xl mx-auto">
+                The <span class="underline decoration-black decoration-4">Growth</span> Blog.
+            </h1>
+            <p class="text-lg text-neutral-600 max-w-2xl mx-auto leading-relaxed">
+                Actionable advice on performance marketing, SEO, paid advertising, and scaling your business online.
+            </p>
+        </div>
+    </section>
+
+    <!-- FEATURED POST -->
+    <section class="pb-16 max-w-7xl mx-auto px-6">
+        <div class="p-8 md:p-12 rounded-3xl bg-black text-white relative overflow-hidden shadow-2xl group cursor-pointer" data-aos="fade-up" data-cursor="link">
+            <!-- Background Accent -->
+            <div class="absolute top-0 right-0 w-64 h-64 bg-neutral-800 rounded-full blur-3xl opacity-50 group-hover:opacity-70 transition-opacity"></div>
+            
+            <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-neutral-800 border border-neutral-700 text-[10px] font-mono tracking-widest text-neutral-300 uppercase">
+                        Featured Article
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-black leading-tight group-hover:underline decoration-2 underline-offset-4">
+                        Why Most Meta Ads Fail (And How to Fix Yours)
+                    </h2>
+                    <p class="text-neutral-400 text-sm leading-relaxed max-w-lg">
+                        Most businesses burn their ad budget by targeting the wrong audiences or using weak creatives. Here is the exact framework I use to turn failing campaigns into profitable lead generators.
+                    </p>
+                    <div class="flex items-center gap-4 pt-2">
+                        <div class="w-10 h-10 rounded-full bg-neutral-800 flex items-center justify-center text-xs font-bold">SF</div>
+                        <div>
+                            <p class="text-sm font-bold">Salmanul Faris</p>
+                            <p class="text-[10px] font-mono text-neutral-500">Oct 15, 2026 · 5 min read</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden lg:flex justify-end">
+                    <div class="w-64 h-64 rounded-2xl border border-neutral-800 bg-neutral-900 flex flex-col items-center justify-center space-y-4 shadow-inner">
+                        <i class="fa-solid fa-bullseye text-5xl text-neutral-700 group-hover:text-white transition-colors"></i>
+                        <span class="text-xs font-mono text-neutral-500 uppercase tracking-widest">Read Case Study</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RECENT POSTS GRID -->
+    <section class="py-16 max-w-7xl mx-auto px-6">
+        <div class="flex items-center justify-between mb-12 border-b border-neutral-200 pb-4">
+            <h3 class="text-2xl font-black text-neutral-900">Recent Articles</h3>
+            <span class="text-xs font-mono uppercase tracking-widest text-neutral-500">Latest Posts</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Post 1 -->
+            <article class="p-6 rounded-3xl border border-neutral-200 bg-white hover:border-black transition-all group cursor-pointer shadow-sm hover:shadow-xl" data-aos="fade-up" data-cursor="link">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-2.5 py-1 bg-neutral-100 text-neutral-600 text-[10px] font-mono uppercase tracking-wider rounded-md">SEO</span>
+                    <i class="fa-solid fa-arrow-right text-neutral-300 group-hover:text-black transition-colors -rotate-45 group-hover:rotate-0"></i>
+                </div>
+                <h4 class="text-xl font-bold text-neutral-900 mb-3 group-hover:underline decoration-1 underline-offset-4">The Ultimate Local SEO Checklist for Calicut Businesses</h4>
+                <p class="text-sm text-neutral-600 line-clamp-3 mb-6">If you own a local business, showing up on Google Maps is critical. Follow this step-by-step checklist to dominate local search results.</p>
+                <div class="flex items-center justify-between text-[10px] font-mono text-neutral-400 mt-auto pt-4 border-t border-neutral-100">
+                    <span>Oct 10, 2026</span>
+                    <span>4 min read</span>
+                </div>
+            </article>
+
+            <!-- Post 2 -->
+            <article class="p-6 rounded-3xl border border-neutral-200 bg-white hover:border-black transition-all group cursor-pointer shadow-sm hover:shadow-xl" data-aos="fade-up" data-aos-delay="100" data-cursor="link">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-2.5 py-1 bg-neutral-100 text-neutral-600 text-[10px] font-mono uppercase tracking-wider rounded-md">Google Ads</span>
+                    <i class="fa-solid fa-arrow-right text-neutral-300 group-hover:text-black transition-colors -rotate-45 group-hover:rotate-0"></i>
+                </div>
+                <h4 class="text-xl font-bold text-neutral-900 mb-3 group-hover:underline decoration-1 underline-offset-4">5 Negative Keyword Mistakes Destroying Your ROI</h4>
+                <p class="text-sm text-neutral-600 line-clamp-3 mb-6">Are you wasting money on irrelevant clicks? Learn how to structure your negative keyword lists properly to save budget and increase conversions.</p>
+                <div class="flex items-center justify-between text-[10px] font-mono text-neutral-400 mt-auto pt-4 border-t border-neutral-100">
+                    <span>Oct 05, 2026</span>
+                    <span>6 min read</span>
+                </div>
+            </article>
+
+            <!-- Post 3 -->
+            <article class="p-6 rounded-3xl border border-neutral-200 bg-white hover:border-black transition-all group cursor-pointer shadow-sm hover:shadow-xl" data-aos="fade-up" data-aos-delay="200" data-cursor="link">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="px-2.5 py-1 bg-neutral-100 text-neutral-600 text-[10px] font-mono uppercase tracking-wider rounded-md">Strategy</span>
+                    <i class="fa-solid fa-arrow-right text-neutral-300 group-hover:text-black transition-colors -rotate-45 group-hover:rotate-0"></i>
+                </div>
+                <h4 class="text-xl font-bold text-neutral-900 mb-3 group-hover:underline decoration-1 underline-offset-4">How to Balance SEO and Paid Ads for Maximum Growth</h4>
+                <p class="text-sm text-neutral-600 line-clamp-3 mb-6">Should you invest in long-term organic growth or immediate paid traffic? The answer is usually both. Here is how to balance your budget.</p>
+                <div class="flex items-center justify-between text-[10px] font-mono text-neutral-400 mt-auto pt-4 border-t border-neutral-100">
+                    <span>Sep 28, 2026</span>
+                    <span>5 min read</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- NEWSLETTER CTA -->
+    <section class="py-24 bg-neutral-50 border-t border-neutral-200 mt-12">
+        <div class="max-w-3xl mx-auto px-6 text-center space-y-6" data-aos="fade-up">
+            <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-neutral-900">Get Marketing Tips in Your Inbox</h2>
+            <p class="text-neutral-600">No spam. Just actionable strategies on ads, SEO, and scaling your business. Unsubscribe anytime.</p>
+            <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto pt-4" onsubmit="event.preventDefault(); alert('Newsletter feature coming soon!');">
+                <input type="email" placeholder="Enter your email address" required class="flex-1 px-5 py-4 rounded-full border border-neutral-300 bg-white focus:outline-none focus:border-black text-sm" data-cursor="explore">
+                <button type="submit" class="px-8 py-4 bg-black text-white font-semibold rounded-full hover:bg-neutral-800 transition-all shadow-md" data-cursor="button">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-neutral-200 bg-white">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="space-y-1 text-center sm:text-left">
+                <h4 class="font-black text-sm uppercase tracking-wider text-neutral-900">Salmanul Faris</h4>
+                <p class="text-xs font-mono text-neutral-500">Digital Marketer & Performance Marketer · Calicut, Kerala</p>
+            </div>
+            <p class="text-xs font-mono text-neutral-400">© 2026 Salmanul Faris. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Library Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, duration: 800, offset: 50 });
+
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => { mobileMenu.classList.add('hidden'); });
+        });
+
+        // Custom Mouse Cursor Logic
+        const cursor = document.getElementById('custom-cursor');
+        const cursorLabel = document.getElementById('cursor-label');
+        let mouseX = 0, mouseY = 0, cursorX = 0, cursorY = 0;
+
+        window.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX; mouseY = e.clientY;
+        });
+
+        function renderCursor() {
+            cursorX += (mouseX - cursorX) * 0.2;
+            cursorY += (mouseY - cursorY) * 0.2;
+            cursor.style.transform = `translate3d(${cursorX}px, ${cursorY}px, 0)`;
+            requestAnimationFrame(renderCursor);
+        }
+        requestAnimationFrame(renderCursor);
+
+        const interactiveElements = document.querySelectorAll('a, button, input, [data-cursor]');
+        interactiveElements.forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                const type = el.getAttribute('data-cursor');
+                cursor.className = "custom-cursor hidden lg:flex";
+                cursorLabel.textContent = "";
+                if (el.tagName === 'BUTTON' || el.tagName === 'A' || type === 'button') {
+                    cursor.classList.add('cursor-expanded');
+                } else if (type === 'explore' || el.querySelector('i')) {
+                    cursor.classList.add('cursor-text-mode');
+                    cursorLabel.textContent = "EXPLORE";
+                } else {
+                    cursor.classList.add('cursor-expanded');
+                }
+            });
+            el.addEventListener('mouseleave', () => {
+                cursor.className = "custom-cursor cursor-dot hidden lg:flex";
+                cursorLabel.textContent = "";
+            });
+        });
+    </script>
+</body>
+</html>
